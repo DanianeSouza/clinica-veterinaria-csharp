@@ -12,6 +12,7 @@ Projeto académico de grupo do CTeSP em Desenvolvimento de Software — ISTEC Po
 ## Índice
 
 - [Funcionalidades](#funcionalidades)
+- [Capturas de ecrã](#capturas-de-ecrã)
 - [Arquitetura](#arquitetura)
 - [Modelo de dados](#modelo-de-dados)
 - [Requisitos](#requisitos)
@@ -30,6 +31,16 @@ Projeto académico de grupo do CTeSP em Desenvolvimento de Software — ISTEC Po
 | Consultas | Registo por animal com data, motivo e valor; histórico de consultas |
 | Observações clínicas | Notas associadas a cada consulta, com data de registo automática |
 | Estatísticas | Total faturado, animal com mais consultas e espécie mais frequente |
+
+## Capturas de ecrã
+
+| Menu principal | Gestão de donos |
+| --- | --- |
+| ![Menu principal](docs/screenshots/menu.png) | ![Gestão de donos](docs/screenshots/donos.png) |
+| **Gestão de animais (com fotografia)** | **Consultas** |
+| ![Gestão de animais](docs/screenshots/animais.png) | ![Consultas](docs/screenshots/consultas.png) |
+| **Observações clínicas** | **Estatísticas** |
+| ![Observações clínicas](docs/screenshots/observacoes.png) | ![Estatísticas](docs/screenshots/estatisticas.png) |
 
 ## Arquitetura
 
