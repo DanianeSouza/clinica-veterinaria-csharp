@@ -1,0 +1,15 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+UpgradeLog*.htm
+Backup/
+
+# Ligacao a base de dados so deste computador (nunca vai para o GitHub)
+DataLayer/Ligacao.Local.cs
+
+# Documentos da entrega academica
+*.pdf
+*.docx
